@@ -1,0 +1,46 @@
+# python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual env
+.venv/
+venv/
+
+# python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# jupyter
+.ipynb_checkpoints/
+
+# macos
+.DS_Store
+
+# outputs
+outputs/predictions/*
+outputs/metrics/*
+outputs/demo/*
+outputs/preprocessing_steps/*
+!outputs/predictions/.gitkeep
+!outputs/metrics/.gitkeep
+!outputs/metrics/ground_truth_template.csv
+!outputs/demo/.gitkeep
+!outputs/preprocessing_steps/.gitkeep
+
+# pretrained base weights (auto-downloaded)
+*.pt
+!models/plate_detector.pt
+
+# models and datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# training runs
+runs/
+
+# logs
+*.log

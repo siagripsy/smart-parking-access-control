@@ -1,0 +1,7 @@
+== References
+
+[1] G. Jocher, A. Chaurasia, and J. Qiu, *Ultralytics YOLO*. GitHub repository, Ultralytics, 2023. Available: https://github.com/ultralytics/ultralytics. Accessed: Apr. 6, 2026.
+
+[2] JaidedAI, *EasyOCR*. GitHub repository, 2020. Available: https://github.com/JaidedAI/EasyOCR. Accessed: Apr. 6, 2026.
+
+[4] Andrew MVD, *Car License Plate Detection*. Kaggle dataset, updated approximately 2020. Available: https://www.kaggle.com/datasets/andrewmvd/car-plate-detection. Accessed: Apr. 6, 2026.
